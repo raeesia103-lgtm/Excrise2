@@ -1,0 +1,55 @@
+a = 27
+b = "apple"
+c = "xyz"
+d = True
+e = False
+f = 12.45
+h = 210
+i = 18
+j = 920
+k = 500
+
+
+print(f < k and a < e)
+print(a < c and a < e)
+print(h < i and a < e)
+print(a < b and a < e)
+print(k < a and a < e)
+print(j < e and a < e)
+print(e < f and a < e)
+print(c < d and a < e)
+print(j < k and a < e)
+print(i < i and a < e)
+
+print(h > i or a < e)
+print(a > b or a < e)
+print(f > k or a < e)
+print(j > e or a < e)
+print(c > d or a < e)
+print(k > a or a < e)
+print(e > f or a < e)
+print(a > c or a < e)
+print(j > k or a < e)
+print(i > i or a < e)
+
+print(not f)
+print(not k)
+print(not e)
+print(not a)
+print(not j)
+print(not c)
+print(not i)
+print(not h)
+print(not b)
+print(not d)
+
+print(type(k))
+print(type(a))
+print(type(h))
+print(type(f))
+print(type(c))
+print(type(e))
+print(type(i))
+print(type(j))
+print(type(d))
+print(type(b))
